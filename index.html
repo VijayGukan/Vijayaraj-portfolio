@@ -12,8 +12,7 @@
 
     <!-- Font Awesome Icons -->
     <link rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-
+href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -25,41 +24,30 @@
 <body>
 
     <!-- PREMIUM PORTFOLIO LOADER -->
-    <div id="page-loader" role="status" aria-label="Loading portfolio">
+    
+<!-- PREMIUM VR LOADER -->
+<div id="loader">
+    <div class="loader-content">
 
-        <div class="loader-content">
-
-            <div class="v-logo">
-                <svg viewBox="0 0 160 130">
-
-                    <circle class="orbit"
-                    cx="80" cy="60" r="47"/>
-
-                    <path class="v-letter"
-                    d="M42 25 L80 100 L118 25"/>
-
-                    <circle class="orbit-dot"
-                    cx="80" cy="13" r="4"/>
-
-                </svg>
-            </div>
-
-            <h2 class="loader-name">VIJAYARAJ</h2>
-
-            <p class="loader-role">
-                WEB DEVELOPER | DATA ANALYTICS
-            </p>
-
-            <div class="loading-track">
-                <div class="loading-progress"></div>
-            </div>
-
-            <p class="loader-status">
-                INITIALIZING DIGITAL EXPERIENCE
-            </p>
-
+        <div class="loader-logo">
+            <div class="logo-ring"></div>
+            <span>VR</span>
         </div>
+
+        <h2>VIJAYARAJ<span>.</span></h2>
+        <p>CREATIVE MINDS. DIGITAL FUTURE.</p>
+
+        <div class="loader-progress">
+            <div id="progress-bar"></div>
+        </div>
+
+        <div class="loader-bottom">
+            <span>INITIALIZING EXPERIENCE</span>
+            <span id="progress-text">00%</span>
+        </div>
+
     </div>
+</div>
 
 
     <!-- NAVIGATION -->
@@ -79,6 +67,13 @@
 
             </ul>
 
+
+      <!-- DARK / LIGHT MODE BUTTON -->
+      <button class="theme-toggle" id="themeToggle"
+        type="button" aria-label="Switch to dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+
             <button class="menu-btn" id="menuBtn"
             aria-label="Toggle navigation">☰</button>
 
@@ -97,9 +92,11 @@
 
             <h1>Hi, I'm <span>Vijayaraj</span></h1>
 
-            <h2>
-                Web Developer & Data Analytics Enthusiast
-            </h2>
+            
+<h2 class="typing-heading">
+    I'm a <span id="typing-text"></span><span class="typing-cursor">|</span>
+</h2>
+
 
             <p class="description">
                 I am passionate about web development,
@@ -151,7 +148,8 @@
             <h2>About <span>Me</span></h2>
 
         </div>
-
+<div class="contact-card">
+    
         <div class="about-content">
 
             <h3>I'm Vijayaraj</h3>
@@ -174,11 +172,13 @@
             </p>
 
         </div>
+</div>
 
     </section>
 
 
-    <!-- EDUCATION SECTION -->
+   <div class="education-card">
+     <!-- EDUCATION SECTION -->
     <section id="education" class="education-section">
 
         <div class="section-heading">
@@ -233,9 +233,11 @@
         </div>
 
     </section>
+   </div>
 
 
-    <!-- SKILLS SECTION -->
+   <div class="skill-card">
+     <!-- SKILLS SECTION -->
     <section class="section skills-section" id="skills">
 
         <div class="section-heading">
@@ -313,9 +315,11 @@
         </div>
 
     </section>
+   </div>
 
 
-    <!-- PROJECTS SECTION -->
+   <div class="project-card">
+     <!-- PROJECTS SECTION -->
     <section class="section" id="projects">
 
         <div class="section-heading">
@@ -390,48 +394,60 @@
         </div>
 
     </section>
+   </div>
 
 
-    <!-- CONTACT SECTION -->
-    <section class="section contact-section" id="contact">
+   
+<!-- CONTACT SECTION -->
+<section id="contact" class="section contact-section">
 
-        <div class="section-heading">
+    <div class="section-heading">
+        <p>GET IN TOUCH</p>
+        <h2>Contact <span>Me</span></h2>
+    </div>
 
-            <p>LET'S CONNECT</p>
+    <div class="contact-card">
 
-            <h2>Contact <span>Me</span></h2>
-
+        <div class="contact-icon">
+            <i class="fas fa-envelope"></i>
         </div>
 
-        <p class="contact-text">
-            Thank you for visiting my portfolio.
-            Feel free to connect with me.
+        <h3>Let's Connect!</h3>
+
+        <p class="contact-description">
+            Feel free to contact me for opportunities,
+            collaborations and professional discussions.
+            I am always interested in learning and connecting.
         </p>
 
         <a href="mailto:vijayaraj4590@gmail.com"
-        class="btn primary">
-            <i class="fa-solid fa-envelope"></i>
+           class="contact-button">
+            <i class="fas fa-paper-plane"></i>
             Send Me an Email
         </a>
 
-
         <div class="social-links">
 
-            <a href="https://www.linkedin.com/in/vijayaraj-p-aa4543293/"
-            target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-linkedin"></i>
-                LinkedIn
+            <a href="https://github.com/VijayGukan"
+               target="_blank"
+               rel="noopener noreferrer">
+                <i class="fab fa-github"></i>
+                GitHub
             </a>
 
-            <a href="https://github.com/VijayGukan"
-            target="_blank" rel="noopener noreferrer">
-                <i class="fa-brands fa-github"></i>
-                GitHub
+            <a href="https://www.linkedin.com/in/vijayaraj-p-aa4543293/"
+               target="_blank"
+               rel="noopener noreferrer">
+                <i class="fab fa-linkedin"></i>
+                LinkedIn
             </a>
 
         </div>
 
-    </section>
+    </div>
+
+</section>
+
 
 
     <!-- FOOTER -->
