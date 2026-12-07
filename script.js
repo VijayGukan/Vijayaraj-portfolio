@@ -17,3 +17,19 @@ document.querySelectorAll(".nav-links a").forEach(function (link) {
 // Automatic Copyright Year
 document.getElementById("year").textContent =
     new Date().getFullYear();
+
+function hidePortfolioLoader() {
+    const loader = document.getElementById("page-loader");
+
+    if (loader) {
+        loader.classList.add("loader-hidden");
+    }
+}
+
+if (document.readyState === "complete") {
+    hidePortfolioLoader();
+} else {
+    window.addEventListener("load", hidePortfolioLoader, {
+        once: true
+    });
+}

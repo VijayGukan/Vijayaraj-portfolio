@@ -495,3 +495,136 @@ footer {
     font-size: 45px;
     color: #00bcd4;
 }
+
+/* PREMIUM BRAND LOADER */
+
+#page-loader {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: #0b1220;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.5s ease,
+                visibility 0.5s ease;
+}
+
+#page-loader.loader-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.loader-content {
+    width: min(90%, 380px);
+    text-align: center;
+}
+
+.v-logo svg {
+    width: 150px;
+    max-width: 45vw;
+    overflow: visible;
+}
+
+.orbit {
+    fill: none;
+    stroke: #334155;
+    stroke-width: 1.5;
+    stroke-dasharray: 5 6;
+    transform-origin: 80px 60px;
+    animation: orbit-spin 5s linear infinite;
+}
+
+.v-letter {
+    fill: none;
+    stroke: #60a5fa;
+    stroke-width: 7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    stroke-dasharray: 180;
+    stroke-dashoffset: 180;
+    animation: draw-v 1.3s ease forwards;
+}
+
+.orbit-dot {
+    fill: #93c5fd;
+}
+
+.loader-name {
+    color: #ffffff;
+    font-size: clamp(25px, 6vw, 34px);
+    letter-spacing: 6px;
+    margin: 18px 0 8px;
+    animation: name-reveal 0.9s ease both;
+}
+
+.loader-role {
+    color: #93c5fd;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.loading-track {
+    width: 75%;
+    height: 3px;
+    background: #263449;
+    margin: 30px auto 15px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.loading-progress {
+    width: 35%;
+    height: 100%;
+    background: #60a5fa;
+    border-radius: 10px;
+    animation: progress-flow 1.5s ease-in-out infinite;
+}
+
+.loader-status {
+    color: #94a3b8;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+@keyframes draw-v {
+    to { stroke-dashoffset: 0; }
+}
+
+@keyframes orbit-spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes name-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes progress-flow {
+    from { transform: translateX(-120%); }
+    to { transform: translateX(350%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #page-loader,
+    #page-loader * {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .v-letter {
+        stroke-dashoffset: 0;
+    }
+}
