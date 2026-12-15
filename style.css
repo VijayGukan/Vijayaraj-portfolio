@@ -1,4 +1,3 @@
-
 * {
     margin: 0;
     padding: 0;
@@ -302,10 +301,6 @@ header {
     font-size: 11px;
 }
 
-
-
-
-
 /* Footer */
 footer {
     padding: 25px;
@@ -370,6 +365,7 @@ footer {
         font-size: 19px;
     }
 }
+
 .social-links {
     display: flex;
     justify-content: center;
@@ -388,8 +384,7 @@ footer {
     text-decoration: underline;
 }
 
-
-
+/* Education */
 .education-section {
     padding: 70px 10%;
     text-align: center;
@@ -442,7 +437,7 @@ footer {
     line-height: 1.6;
 }
 
-
+/* Profile */
 .profile-card {
     display: flex;
     flex-direction: column;
@@ -465,7 +460,6 @@ footer {
     margin: 0 auto 20px;
     display: block;
     flex-shrink: 0;
-    
 }
 
 .profile-card h3 {
@@ -484,13 +478,13 @@ footer {
         height: 200px;
     }
 }
+
 .skill-icon i {
     font-size: 45px;
     color: #00bcd4;
 }
 
 /* PREMIUM BRAND LOADER */
-
 
 /* ===== PREMIUM VR LOADER ===== */
 
@@ -734,8 +728,6 @@ body.intro-complete .hero-buttons {
 
 /* ===== PREMIUM ANIMATED BACKGROUND ===== */
 
-
-
 /* Mobile optimization */
 
 @media (max-width: 768px) {
@@ -764,11 +756,6 @@ body.intro-complete .hero-buttons {
     }
 }
 
-
-
-
-
-
 /* Soft glow behind profile */
 
 .profile-card {
@@ -796,8 +783,6 @@ body.intro-complete .hero-buttons {
         animation: none;
     }
 }
-
-
 
 /* =================================
    VR GLOBAL PREMIUM GRADIENT LIGHT
@@ -879,7 +864,6 @@ body.intro-complete .hero-buttons {
 .education-card,
 .skill-card,
 .btn {
-
     position: relative;
     transform-style: preserve-3d;
 
@@ -898,7 +882,6 @@ body.intro-complete .hero-buttons {
 .contact-section .contact-text:hover,
 .contact-section > .btn:hover,
 .contact-section .social-links a:hover {
-
     box-shadow:
         0 15px 35px rgba(100, 80, 220, 0.16);
 }
@@ -907,7 +890,6 @@ body.intro-complete .hero-buttons {
 
 .education-card .education-icon,
 .skill-card .skill-icon {
-
     transition:
         transform 0.4s ease,
         color 0.4s ease;
@@ -915,7 +897,6 @@ body.intro-complete .hero-buttons {
 
 .education-card:hover .education-icon,
 .skill-card:hover .skill-icon {
-
     transform: translateZ(20px) scale(1.12);
     color: #8b5cf6;
 }
@@ -932,13 +913,11 @@ body.intro-complete .hero-buttons {
 /* Mobile: disable mouse tilt */
 
 @media (max-width: 768px) {
-
     .education-card,
     .skill-card,
     .contact-section .contact-text,
     .contact-section > .btn,
     .contact-section .social-links a {
-
         transform: none !important;
         will-change: auto;
     }
@@ -947,17 +926,14 @@ body.intro-complete .hero-buttons {
 /* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
-
     .education-card,
     .skill-card,
     .contact-section .contact-text,
     .contact-section > .btn,
     .contact-section .social-links a {
-
         transition: none;
     }
 }
-
 
 /* Icon animation */
 
@@ -982,8 +958,6 @@ body.intro-complete .hero-buttons {
         transform: none !important;
     }
 }
-
-
 
 /* =====================================
    PREMIUM PURPLE PORTFOLIO BACKGROUND
@@ -1090,8 +1064,6 @@ body {
         0 0 25px rgba(6,182,212,0.15);
     border-color: #a78bfa;
 }
-
-
 
 /* =====================================
    PREMIUM CONTACT SECTION
@@ -1253,7 +1225,6 @@ body {
 /* Contact responsive */
 
 @media (max-width: 768px) {
-
     .contact-section {
         padding: 65px 7%;
     }
@@ -1426,7 +1397,7 @@ body,
 header,
 .hero,
 .section,
-.education-section,
+education-section,
 .about-content,
 .education-card,
 .skill-card,
@@ -1492,5 +1463,238 @@ body.dark-mode #typing-text {
 @media (prefers-reduced-motion: reduce) {
     .typing-cursor {
         animation: none;
+    }
+}
+
+/* ===== INTERACTIVE SKILL NETWORK ===== */
+
+.skill-network-section {
+    width: 100%;
+    max-width: 760px;
+    margin: 70px auto 0;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.network-heading h3 {
+    margin-bottom: 10px;
+    color: var(--dark, #25204a);
+    font-size: 28px;
+}
+
+.network-heading p {
+    margin-bottom: 35px;
+    color: #888;
+}
+
+.skill-network {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    aspect-ratio: 3 / 2;
+    height: auto;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 25px;
+    background: radial-gradient(
+        circle,
+        rgba(130, 90, 255, 0.09),
+        rgba(0, 200, 255, 0.03),
+        transparent 75%
+    );
+}
+
+.network-lines {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.network-lines line {
+    stroke: #8b5cf6;
+    stroke-width: 1.8;
+    stroke-dasharray: 7 7;
+    opacity: 0.55;
+    animation: networkFlow 4s linear infinite;
+}
+
+@keyframes networkFlow {
+    to {
+        stroke-dashoffset: -56;
+    }
+}
+
+.network-center,
+.network-node {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 50%;
+    font-weight: 700;
+    text-align: center;
+    transition:
+        left 0.3s ease,
+        top 0.3s ease,
+        background 0.3s ease,
+        color 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.network-center {
+    top: 50%;
+    left: 50%;
+    width: 105px;
+    height: 105px;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(135deg, #7c3aed, #06b6d4);
+    color: #fff;
+    box-shadow: 0 0 30px rgba(124, 58, 237, 0.5);
+    font-size: 16px;
+}
+
+.network-node {
+    width: 82px;
+    height: 82px;
+    padding: 5px;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    color: #5132a0;
+    border: 2px solid #a78bfa;
+    box-shadow: 0 5px 20px rgba(100, 70, 200, 0.15);
+    font-size: 12px;
+    cursor: pointer;
+}
+
+/* Evenly spaced nodes around the centre */
+
+.node-html {
+    top: 10%;
+    left: 50%;
+}
+
+.node-css {
+    top: 23%;
+    left: 80%;
+}
+
+.node-js {
+    top: 65%;
+    left: 83%;
+}
+
+.node-python {
+    top: 91%;
+    left: 65%;
+}
+
+.node-powerbi {
+    top: 91%;
+    left: 35%;
+}
+
+.node-excel {
+    top: 65%;
+    left: 17%;
+}
+
+.node-word {
+    top: 23%;
+    left: 20%;
+}
+
+/* Keep the same centering while a node is hovered or selected */
+
+.network-node:hover {
+    transform: translate(-50%, -50%) scale(1.12);
+    background: linear-gradient(135deg, #7c3aed, #06b6d4);
+    color: #fff;
+    border-color: #06b6d4;
+    box-shadow: 0 0 25px rgba(124, 58, 237, 0.5);
+}
+
+.network-node.active-node {
+    transform: translate(-50%, -50%) scale(1.12);
+    background: linear-gradient(135deg, #7c3aed, #06b6d4);
+    color: #fff;
+    border-color: #06b6d4;
+    box-shadow: 0 0 30px rgba(6, 182, 212, 0.7);
+}
+
+/* Dark mode */
+
+body.dark-mode .network-heading h3 {
+    color: #fff;
+}
+
+body.dark-mode .network-heading p {
+    color: #cbd5e1;
+}
+
+body.dark-mode .network-node {
+    background: #242039;
+    color: #c4b5fd;
+    border-color: #8b5cf6;
+}
+
+body.dark-mode .network-node:hover,
+body.dark-mode .network-node.active-node {
+    background: linear-gradient(135deg, #7c3aed, #06b6d4);
+    color: #fff;
+}
+
+/* Mobile responsive */
+
+@media (max-width: 500px) {
+    .skill-network-section {
+        margin-top: 45px;
+        padding: 25px 0;
+    }
+
+    .network-heading h3 {
+        font-size: 23px;
+    }
+
+    .network-heading p {
+        font-size: 13px;
+        margin-bottom: 25px;
+    }
+
+    .skill-network {
+        width: 100%;
+        max-width: 420px;
+        aspect-ratio: 3 / 2;
+    }
+
+    .network-center {
+        width: 78px;
+        height: 78px;
+        font-size: 12px;
+    }
+
+    .network-node {
+        width: 62px;
+        height: 62px;
+        font-size: 9px;
+    }
+}
+
+/* Respect reduced-motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    .network-lines line {
+        animation: none;
+    }
+
+    .network-center,
+    .network-node {
+        transition: none;
     }
 }

@@ -360,3 +360,27 @@ if (typingText) {
 
     typeEffect();
 }
+
+
+/* ===== SKILL NETWORK INTERACTION ===== */
+
+const skillNodes = document.querySelectorAll(".network-node");
+
+skillNodes.forEach((node) => {
+
+    node.addEventListener("click", () => {
+
+        // Remove previous selection
+        skillNodes.forEach((item) => {
+            item.classList.remove("active-node");
+        });
+
+        // Highlight selected skill
+        node.classList.add("active-node");
+
+        // Show selected skill name
+        console.log("Selected Skill: " + node.textContent);
+
+    });
+
+});
